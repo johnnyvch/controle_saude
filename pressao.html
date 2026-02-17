@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Pressão</title>
+    <link rel="stylesheet" href="pressao.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Registro de Pressão Arterial</h2>
+
+    <form id="formPressao">
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Hora</th>
+                        <th>Sistólica</th>
+                        <th>Diastólica</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaPressao"></tbody>
+            </table>
+        </div>
+
+        <div class="buttons">
+            <button type="submit" class="btn btn-primary">Salvar registros</button>
+            <button type="button" class="btn btn-secondary" onclick="voltarDashboard()">Voltar</button>
+        </div>
+
+    </form>
+
+    <p id="msg"></p>
+
+</div>
+
+<script src="pressao.js"></script>
+</body>
+</html>

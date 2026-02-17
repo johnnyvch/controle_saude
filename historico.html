@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Histórico de Saúde</title>
+    <link rel="stylesheet" href="historico.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Histórico de Saúde</h2>
+
+    <div class="abas">
+        <button id="abaPressao" class="ativo" onclick="mostrarAba('pressao')">Pressão</button>
+        <button id="abaGlicemia" onclick="mostrarAba('glicemia')">Glicemia</button>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr id="cabecalho"></tr>
+            </thead>
+            <tbody id="tabelaHistorico"></tbody>
+        </table>
+    </div>
+
+    <div class="buttons">
+        <button class="btn-secondary" onclick="voltarDashboard()">Voltar</button>
+    </div>
+
+    <p id="msg"></p>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="historico.js"></script>
+</body>
+</html>

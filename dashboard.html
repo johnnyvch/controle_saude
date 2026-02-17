@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel do Usuário</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Controle de Saúde</h1>
+
+    <div class="cards">
+        <div class="card" onclick="irParaPressao()">
+            <div class="icon">🩺</div>
+            <div class="text">Registrar Pressão</div>
+        </div>
+
+        <div class="card" onclick="irParaGlicemia()">
+            <div class="icon">🩸</div>
+            <div class="text">Registrar Glicemia</div>
+        </div>
+
+        <div class="card" onclick="irParaHistorico()">
+            <div class="icon">📄</div>
+            <div class="text">Histórico</div>
+        </div>
+    </div>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

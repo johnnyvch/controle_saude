@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Glicemia</title>
+    <link rel="stylesheet" href="glicemia.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Registro de Glicemia</h2>
+
+    <form id="formGlicemia">
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Jejum</th>
+                        <th>2h Café</th>
+                        <th>Antes Almoço</th>
+                        <th>2h Almoço</th>
+                        <th>Antes Jantar</th>
+                        <th>2h Jantar</th>
+                        <th>Ao Deitar</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaGlicemia"></tbody>
+            </table>
+        </div>
+
+        <div class="buttons">
+            <button type="submit" class="btn btn-primary">Salvar registros</button>
+            <button type="button" class="btn btn-secondary" onclick="voltarDashboard()">Voltar</button>
+        </div>
+
+    </form>
+
+    <p id="msg"></p>
+
+</div>
+
+<script src="glicemia.js"></script>
+</body>
+</html>
